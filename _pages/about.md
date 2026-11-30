@@ -18,4 +18,4 @@ Before my Ph.D., I earned my Master’s in Statistics at the University of Michi
 
 In Summer 2025, I was a *Data Science Intern* the [Center for Naval Analyses (CNA)](https://www.cna.org/).
 
-In Summer 2026, I will be a *Business Data Scientist Intern* at Google under the Sales and Applied AI team.
+In Summer 2026, I was be a *Business Data Scientist Intern* at Google under the Sales and Applied AI team.
