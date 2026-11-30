@@ -423,9 +423,7 @@ redirect_from:
         <a href="https://d3c.isr.umich.edu/person/daniel-almirall/">Daniel Almirall</a>.
         <br>
         Supported by the
-        <a href="https://rackham.umich.edu/funding/rackham-merit-fellowship-program/">Rackham Merit Fellowship</a>
-        through the
-        <a href="https://lsa.umich.edu/stats/masters_students/mastersprograms/bridge-stats-masters-program.html">Statistics Bridge Master's Program</a>.
+        <a href="https://rackham.umich.edu/funding/rackham-merit-fellowship-program/">Rackham Merit Fellowship</a>.
       </p>
 
     </div>
