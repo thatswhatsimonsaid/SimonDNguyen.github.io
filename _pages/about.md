@@ -269,10 +269,7 @@ redirect_from:
   <div class="research-tags">
     <span class="research-tag">Active Learning</span>
     <span class="research-tag">Reinforcement Learning</span>
-    <span class="research-tag">Statistical Machine Learning</span>
-    <span class="research-tag">Rashomon Sets</span>
     <span class="research-tag">Uncertainty Quantification</span>
-    <span class="research-tag">Algorithmic Stability</span>
     <span class="research-tag">Causal Inference</span>
   </div>
 

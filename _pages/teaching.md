@@ -15,7 +15,7 @@ author_profile: true
 
 
   <!-- Teaching statistics -->
-
+<!-- 
   <div class="stats-grid">
 
     <div class="stat-card">
@@ -34,7 +34,7 @@ author_profile: true
     </div>
 
   </div>
-
+ -->
 
   <!-- University of Washington -->
 

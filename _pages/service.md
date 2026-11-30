@@ -71,6 +71,7 @@ author_profile: true
         and Uncertainty
       </div>
       <div class="item-meta">Workshop Reviewer</div>
+      <span class="year-badge">2024</span>
     </div>
   </div>
 
@@ -106,10 +107,10 @@ author_profile: true
 
     <div class="service-content">
       <div class="item-title">
-        University of Washington
+        Statistical Consultant
       </div>
       <div class="item-meta">
-        Statistical Consultant
+        University of Washington, Seattle
       </div>
     </div>
 
