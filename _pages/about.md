@@ -308,9 +308,7 @@ redirect_from:
 
       <p class="position-description">
         Developed reinforcement learning approaches for
-        next-best-action recommendation systems, exploring
-        sequential decision-making strategies to recommend
-        bundles of actions.
+        advertisement recommendation systems.
       </p>
 
     </div>
@@ -423,17 +421,14 @@ redirect_from:
 
       <p class="position-description">
         Advisers:
-       <a href="https://lsa.umich.edu/stats/people/faculty/bbh.html">
-        Ben B. Hansen</a> and
-       <a href="https://d3c.isr.umich.edu/person/daniel-almirall/">
-          Daniel Almirall</a>.
-
+        <a href="https://lsa.umich.edu/stats/people/faculty/bbh.html">Ben B. Hansen</a>
+        and
+        <a href="https://d3c.isr.umich.edu/person/daniel-almirall/">Daniel Almirall</a>.
+        <br>
         Supported by the
-        <a href="https://rackham.umich.edu/funding/rackham-merit-fellowship-program/">
-          Rackham Merit Fellowship</a>
+        <a href="https://rackham.umich.edu/funding/rackham-merit-fellowship-program/">Rackham Merit Fellowship</a>
         through the
-        <a href="https://lsa.umich.edu/stats/masters_students/mastersprograms/bridge-stats-masters-program.html">
-          Statistics Bridge Master's Program</a>.
+        <a href="https://lsa.umich.edu/stats/masters_students/mastersprograms/bridge-stats-masters-program.html">Statistics Bridge Master's Program</a>.
       </p>
 
     </div>
@@ -462,10 +457,6 @@ redirect_from:
         <br>
         B.A. in Economics
       </div>
-
-      <p class="position-description">
-        Minor in Statistics
-      </p>
 
       <div class="position-date">
         Irvine, CA
