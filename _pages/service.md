@@ -47,7 +47,7 @@ author_profile: true
   <div class="service-row">
     <div class="service-content">
       <div class="item-title">
-        AAAI MURE Workshop
+        AAAI Workshop on Model Uncertainty and the Rashomon Effect
       </div>
       <div class="item-meta">Workshop Reviewer</div>
     </div>
@@ -88,24 +88,6 @@ author_profile: true
   <div class="service-row">
 
     <div class="service-content">
-
-      <div class="item-title">
-        <a href="https://spa-drp.github.io/currentmentors.html">
-          Undergraduate Statistics Directed Reading Program
-        </a>
-      </div>
-
-      <div class="item-meta">
-        Mentor · Mentee: Troy Russo
-      </div>
-
-    </div>
-
-  </div>
-
-  <div class="service-row">
-
-    <div class="service-content">
       <div class="item-title">
         Statistical Consultant
       </div>
@@ -115,6 +97,26 @@ author_profile: true
     </div>
 
     <span class="year-badge">2025</span>
+
+  </div>
+
+  <div class="service-row">
+
+    <div class="service-content">
+
+      <div class="item-title">
+        <a href="https://spa-drp.github.io/currentmentors.html">
+          Undergraduate Statistics Directed Reading Program
+        </a>
+      </div>
+
+      <div class="item-meta">
+        Mentee: Troy Russo
+      </div>
+
+    </div>
+
+      <span class="year-badge">2025 - Present</span>
 
   </div>
 
@@ -155,6 +157,8 @@ author_profile: true
         Student Reviewer · University of Washington
       </div>
     </div>
+
+    <span class="year-badge">2025 - Present</span>
 
   </div>
 
