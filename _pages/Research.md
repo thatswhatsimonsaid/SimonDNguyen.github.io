@@ -216,7 +216,7 @@ redirect_from:
   <article class="research-card">
 
     <div class="research-figure">
-      <img src="{{ '/images/research/wigs.svg' | relative_url }}"
+      <img src="/SimonDNguyen.github.io/images/research/wigs.svg"
           alt="Adaptive sampling">
 
       <div class="figure-caption">
@@ -298,7 +298,7 @@ redirect_from:
   <article class="research-card">
 
     <div class="research-figure">
-      <img src="{{ '/images/research/real.svg' | relative_url }}"
+      <img src="/SimonDNguyen.github.io/images/research/real.svg"
           alt="Rashomon model multiplicity">
 
       <div class="figure-caption">
@@ -394,7 +394,7 @@ redirect_from:
   <article class="research-card">
 
     <div class="research-figure">
-      <img src="{{ '/images/research/stability.svg' | relative_url }}"
+      <img src="/SimonDNguyen.github.io/images/research/stability.svg"
           alt="Decision boundary stability">
 
       <div class="figure-caption">
@@ -493,7 +493,7 @@ redirect_from:
   <article class="research-card">
 
     <div class="research-figure">
-      <img src="{{ '/images/research/matching.svg' | relative_url }}"
+      <img src="/SimonDNguyen.github.io/images/research/matching.svg"
           alt="Treated-control optimal matching">
 
       <div class="figure-caption">
@@ -522,7 +522,8 @@ redirect_from:
       </div>
 
       <div class="paper-links">
-        <a href="{{ '/files/ICHPS_Presentation.pdf' | relative_url }}">
+        <a href="/SimonDNguyen.github.io/files/ICHPS_Presentation.pdf"
+          target="_blank" rel="noopener noreferrer">
           <i class="fas fa-file-powerpoint" aria-hidden="true"></i>
           Presentation
         </a>

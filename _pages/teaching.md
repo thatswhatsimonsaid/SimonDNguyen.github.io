@@ -6,7 +6,7 @@ redirect_from:
 ---
 
 **University of Washington, Seattle**
-* [*Visualizing Data *](https://stat.uw.edu/academics/course-catalog/stat-451)
+* [*Visualizing Data*](https://stat.uw.edu/academics/course-catalog/stat-451)
 * [*Introduction to Applied Machine Learning*](https://courses.cs.washington.edu/courses/cse416/)
 * [*Introduction to Statistical Machine Learning*](https://stat.uw.edu/academics/course-catalog/stat-435)
 * [*Applied Regression and Analysis of Variance*](https://stat.uw.edu/academics/course-catalog/stat-423)
