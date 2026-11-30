@@ -236,10 +236,11 @@ redirect_from:
       </div>
 
       <p class="paper-description">
-        We develop a reinforcement learning-driven sampling
-        strategy that dynamically balances exploration and
-        investigation, improving predictive accuracy and
-        labeling efficiency across 18 benchmark datasets.
+        We develop a reinforcement learning–driven active 
+        learning framework that dynamically selects the 
+        most informative data for model training, improving 
+        predictive accuracy while reducing labeling costs 
+        across diverse datasets.
       </p>
 
       <div class="research-tags">
@@ -318,10 +319,12 @@ redirect_from:
       </div>
 
       <p class="paper-description">
-        We introduce an active learning framework that
-        leverages the Rashomon set of near-optimal models
-        to characterize epistemic uncertainty and improve
-        labeling efficiency through model multiplicity.
+        We introduce an interpretable active learning 
+        framework that leverages the full set of 
+        near-optimal decision trees (the Rashomon set)
+        to identify the most informative training examples, 
+        reducing data-labeling costs and improving learning 
+        efficiency, particularly in noisy environments.
       </p>
 
       <div class="research-tags">
@@ -411,9 +414,10 @@ redirect_from:
       </div>
 
       <p class="paper-description">
-        We investigate when subbagging and Rashomon ensembles
-        stabilize classifiers, demonstrating that ensembling
-        can counterintuitively destabilize already-stable
+        We investigate when subbagging and ensembing the set
+        of near-optimal models (the Rashomon set) stabilizes 
+        classifiers, demonstrating that ensembling can 
+        counterintuitively destabilize already-stable
         prediction algorithms.
       </p>
 
@@ -506,9 +510,9 @@ redirect_from:
 
       <p class="paper-description">
         We develop a constrained propensity score matching
-        algorithm that limits excessive sharing of controls,
-        improving effective sample size and covariate balance
-        in data-scarce observational clinical studies.
+        algorithm that limits excessive sharing of control,
+        units improving effective sample size and covariate 
+        balance in data-scarce observational clinical studies.
       </p>
 
       <div class="research-tags">
