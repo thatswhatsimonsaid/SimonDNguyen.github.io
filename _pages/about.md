@@ -135,26 +135,6 @@ redirect_from:
   object-fit: contain;
 }
 
-.about-page .google-logo {
-  color: #4285f4;
-}
-
-.about-page .cna-logo {
-  color: #173b62;
-  font-size: 1.2em;
-}
-
-.about-page .uw-logo {
-  color: #4b2e83;
-  font-size: 2em;
-}
-
-.about-page .umich-logo {
-  background: #00274c;
-  color: #ffcb05;
-  font-size: 2em;
-}
-
 /* Experience text */
 .about-page .organization-name {
   font-size: 1.1em;
@@ -409,8 +389,6 @@ redirect_from:
         Advisor:
         <a href="https://thmccormick.github.io/">
           Tyler H. McCormick</a>.
-        Research in statistical machine learning,
-        active learning, and reinforcement learning.
       </p>
 
     </div>
@@ -444,10 +422,12 @@ redirect_from:
       </div>
 
       <p class="position-description">
-        Conducted research in causal inference under the
-        guidance of
-        <a href="https://lsa.umich.edu/stats/people/faculty/bbh.html">
-          Ben B. Hansen</a>.
+        Advisers:
+       <a href="https://lsa.umich.edu/stats/people/faculty/bbh.html">
+        Ben B. Hansen</a> and
+       <a href="https://d3c.isr.umich.edu/person/daniel-almirall/">
+          Daniel Almirall</a>.
+
         Supported by the
         <a href="https://rackham.umich.edu/funding/rackham-merit-fellowship-program/">
           Rackham Merit Fellowship</a>
@@ -455,6 +435,41 @@ redirect_from:
         <a href="https://lsa.umich.edu/stats/masters_students/mastersprograms/bridge-stats-masters-program.html">
           Statistics Bridge Master's Program</a>.
       </p>
+
+    </div>
+
+  </div>
+
+  <!-- University of California, Irvine -->
+
+  <div class="experience-card">
+
+    <div class="organization-logo">
+      <img src="/SimonDNguyen.github.io/images/logos/uci.svg"
+           alt="University of California, Irvine">
+    </div>
+
+    <div>
+
+      <div class="organization-name">
+        <a href="https://uci.edu/">
+          University of California, Irvine
+        </a>
+      </div>
+
+      <div class="position-title">
+        B.S. in Mathematics
+        <br>
+        B.A. in Economics
+      </div>
+
+      <p class="position-description">
+        Minor in Statistics
+      </p>
+
+      <div class="position-date">
+        Irvine, CA
+      </div>
 
     </div>
 

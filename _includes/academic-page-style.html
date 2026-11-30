@@ -1,0 +1,272 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;style&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--academic-accent: #315b80;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--academic-muted: #697580;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--academic-border: #dce2e8;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>--academic-light: #eef3f8;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>line-height: 1.65;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Page description */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .page-intro {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-muted);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.9em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 24px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Section headings */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .section-heading {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 1.35em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 1.6em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 0.6em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-bottom: 2px solid var(--academic-border);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Timeline */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .year-heading {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 1.3em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 28px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-bottom: 1px solid var(--academic-border);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .timeline-item {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-left: 7px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 0 0 24px 24px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-left: 2px solid var(--academic-border);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .timeline-item::before {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>content: "";</p>
+<p class="p1"><span class="Apple-converted-space">  </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>left: -6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>top: 7px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>height: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: var(--academic-accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 50%;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .timeline-item:last-child {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding-bottom: 8px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Item information */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .item-title {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 1em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>line-height: 1.4;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-bottom: 5px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .item-title a {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .item-title a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .item-meta {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-muted);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.8em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 5px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .item-link {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.8em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Award badges */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .award-badge {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: #fff3d6;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: #91661e;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 4px 9px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.75em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 7px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Teaching statistics */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .stats-grid {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>grid-template-columns: repeat(3, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin: 20px 0 30px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: var(--academic-light);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 18px 8px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .stat-number {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 1.8em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>line-height: 1.2;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .stat-label {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-muted);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.75em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 6px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* University headings */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .university-header {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-top: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-bottom: 2px solid var(--academic-border);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .university-logo {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 62px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>height: 62px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>flex-shrink: 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>justify-content: center;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .university-logo img {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>height: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>object-fit: contain;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .university-name {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 1.15em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 700;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .university-location {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-muted);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.8em;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Course and service rows */</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .course-row {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>grid-template-columns: 90px minmax(0, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>align-items: start;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 14px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-bottom: 1px solid var(--academic-border);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .course-code,</p>
+<p class="p1">.academic-page .year-badge {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>background: var(--academic-light);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-radius: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 4px 8px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.75em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>white-space: nowrap;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .course-name {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-size: 0.9em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>font-weight: 500;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>line-height: 1.5;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .course-name a {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>text-decoration: none;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .course-name a:hover {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .service-row {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>align-items: start;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>padding: 15px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>border-bottom: 1px solid var(--academic-border);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .service-content {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>min-width: 0;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">.academic-page .section-icon {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>color: var(--academic-accent);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>margin-right: 7px;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Mobile responsiveness */</p>
+<p class="p2"><br></p>
+<p class="p1">@media (max-width: 600px) {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.academic-page .course-row {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns: 75px minmax(0, 1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.academic-page .stats-grid {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap: 6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.academic-page .stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding: 12px 5px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.academic-page .stat-number {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size: 1.5em;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.academic-page .university-logo {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height: 48px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/style&gt;</p>
+</body>
+</html>
