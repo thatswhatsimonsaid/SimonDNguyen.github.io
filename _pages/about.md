@@ -269,6 +269,7 @@ redirect_from:
   <div class="research-tags">
     <span class="research-tag">Active Learning</span>
     <span class="research-tag">Reinforcement Learning</span>
+    <span class="research-tag">Ensemble Methods</span>
     <span class="research-tag">Uncertainty Quantification</span>
     <span class="research-tag">Causal Inference</span>
   </div>

@@ -108,6 +108,12 @@ author_profile: true
       Toronto, ON, Canada
     </div>
 
+    <a class="item-link"
+      href="https://ww2.amstat.org/meetings/jsm/2023/">
+      Conference website
+      <i class="fas fa-external-link-alt"></i>
+    </a>
+
   </div>
 
   <div class="timeline-item">
@@ -123,6 +129,12 @@ author_profile: true
       <i class="fas fa-map-marker-alt"></i>
       Ann Arbor, MI, USA
     </div>
+
+    <a class="item-link"
+      href="https://symposium2023.icsa.org/">
+      Conference website
+      <i class="fas fa-external-link-alt"></i>
+    </a>
 
   </div>
 
@@ -171,7 +183,7 @@ author_profile: true
     </div>
 
     <a class="item-link"
-       href="https://ww3.aievolution.com/AMSTATevents/Events/viewEv?ev=1728">
+       href="https://ww2.amstat.org/meetings/csp/2023/">
       Conference website
       <i class="fas fa-external-link-alt"></i>
     </a>
@@ -194,7 +206,7 @@ author_profile: true
     </div>
 
     <a class="item-link"
-       href="https://ww3.aievolution.com/AMSTATevents/Events/viewEv?ev=1566">
+       href="https://ww2.amstat.org/meetings/ichps/2023/">
       Conference website
       <i class="fas fa-external-link-alt"></i>
     </a>

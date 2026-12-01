@@ -71,8 +71,8 @@ author_profile: true
         and Uncertainty
       </div>
       <div class="item-meta">Workshop Reviewer</div>
+      </div>
       <span class="year-badge">2024</span>
-    </div>
   </div>
 
 

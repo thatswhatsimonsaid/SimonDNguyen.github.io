@@ -414,7 +414,7 @@ redirect_from:
       </div>
 
       <p class="paper-description">
-        We investigate when subbagging and ensembing the set
+        We investigate when subbagging and ensembling the set
         of near-optimal models (the Rashomon set) stabilizes 
         classifiers, demonstrating that ensembling can 
         counterintuitively destabilize already-stable
@@ -510,8 +510,8 @@ redirect_from:
 
       <p class="paper-description">
         We develop a constrained propensity score matching
-        algorithm that limits excessive sharing of control,
-        units improving effective sample size and covariate 
+        algorithm that limits excessive sharing of control
+        units, improving effective sample size and covariate 
         balance in data-scarce observational clinical studies.
       </p>
 
